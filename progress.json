@@ -1,19 +1,18 @@
 {
  "start_date": "2026-12-31",
  "timezone": "Europe/Oslo",
+ "exam_date": null,
  "settings": {
   "budgets": {
    "weekday": {
     "read": 20,
     "watch": 20,
-    "cap": 45,
-    "quiz": 7
+    "cap": 45
    },
    "weekend": {
     "read": 35,
     "watch": 30,
-    "cap": 70,
-    "quiz": 10
+    "cap": 70
    }
   },
   "tolerance": 4,
@@ -21,12 +20,24 @@
    "min_gap_days": 13,
    "min_minutes": 60,
    "max_minutes": 240
+  },
+  "quiz": {
+   "weekday": {
+    "questions": 10,
+    "reasks": 2
+   },
+   "weekend": {
+    "questions": 20,
+    "reasks": 4
+   }
   }
  },
+ "off_days": [],
  "done": {
   "reading": [],
   "video": [],
-  "labs": {}
+  "labs": {},
+  "final": []
  },
  "days": {}
 }

@@ -1,5 +1,5 @@
 {
-  "_about": "Hand-curated input for tools/build_queue.py. Reading = official Microsoft Learn (AZ-104 learning paths, plus official modules and docs that cover exam objectives the paths miss). Watching = John Savill's Technical Training, chapters chosen for AZ-104. A watch range runs from the 'from' chapter up to, but not including, the 'to' chapter ('to' = null runs to the end of the video).",
+  "_about": "Hand-curated input for tools/build_queue.py. Reading = official Microsoft Learn (AZ-104 learning paths, plus official modules and docs that cover exam objectives the paths miss). Watching = John Savill's Technical Training, chapters chosen for AZ-104. A watch range runs from the 'from' chapter up to, but not including, the 'to' chapter ('to' = null runs to the end of the video). final_days lists the days that follow the material, in order: five domain reviews, the official practice assessment, then exam week (mock exams, a weakest-domain drill, the practice assessments again, and an exam traps sweep). The planner keeps that order but puts days marked weekend on a weekend where it can.",
   "exam": {
     "code": "AZ-104",
     "study_guide": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
@@ -619,7 +619,7 @@
     },
     {
       "id": "B12",
-      "title": "Exam readiness: exam sandbox and the official practice assessment",
+      "title": "Exam readiness: the exam sandbox",
       "domain": "review",
       "review": true,
       "read": [
@@ -627,12 +627,6 @@
           "task": "https://aka.ms/examdemo",
           "title": "Exam sandbox: try the exam UI and question types",
           "minutes": 15
-        },
-        {
-          "task": "https://aka.ms/AZ104-PA",
-          "title": "Official AZ-104 Practice Assessment on AI Skills Navigator (sign in; take it like the real exam)",
-          "minutes": 60,
-          "weekend_only": true
         }
       ],
       "watch": []
@@ -708,6 +702,139 @@
       "id": "LAB_10",
       "file": "LAB_10-Implement_Data_Protection",
       "after": "B10"
+    }
+  ],
+  "final_days": [
+    {
+      "id": "F01",
+      "stage": "review",
+      "title": "Domain review: identity and governance",
+      "kind": "domain_review",
+      "domain": "identity",
+      "minutes": 40,
+      "quiz_questions": null,
+      "reasks": null,
+      "detail": "No new material. Reread the cheat notes of this domain's blocks and its open mistakes, and check its section of the skills measured. The quiz covers the whole domain."
+    },
+    {
+      "id": "F02",
+      "stage": "review",
+      "title": "Domain review: storage",
+      "kind": "domain_review",
+      "domain": "storage",
+      "minutes": 40,
+      "quiz_questions": null,
+      "reasks": null,
+      "detail": "No new material. Reread the cheat notes of this domain's blocks and its open mistakes, and check its section of the skills measured. The quiz covers the whole domain."
+    },
+    {
+      "id": "F03",
+      "stage": "review",
+      "title": "Domain review: compute",
+      "kind": "domain_review",
+      "domain": "compute",
+      "minutes": 40,
+      "quiz_questions": null,
+      "reasks": null,
+      "detail": "No new material. Reread the cheat notes of this domain's blocks and its open mistakes, and check its section of the skills measured. The quiz covers the whole domain."
+    },
+    {
+      "id": "F04",
+      "stage": "review",
+      "title": "Domain review: networking",
+      "kind": "domain_review",
+      "domain": "networking",
+      "minutes": 40,
+      "quiz_questions": null,
+      "reasks": null,
+      "detail": "No new material. Reread the cheat notes of this domain's blocks and its open mistakes, and check its section of the skills measured. The quiz covers the whole domain."
+    },
+    {
+      "id": "F05",
+      "stage": "review",
+      "title": "Domain review: monitoring and backup",
+      "kind": "domain_review",
+      "domain": "monitoring",
+      "minutes": 40,
+      "quiz_questions": null,
+      "reasks": null,
+      "detail": "No new material. Reread the cheat notes of this domain's blocks and its open mistakes, and check its section of the skills measured. The quiz covers the whole domain."
+    },
+    {
+      "id": "F06",
+      "stage": "review",
+      "title": "Official practice assessment (AI Skills Navigator)",
+      "kind": "assessment",
+      "weekend": true,
+      "minutes": 75,
+      "quiz_questions": 0,
+      "reasks": 0,
+      "url": "https://aka.ms/AZ104-PA",
+      "detail": "First attempt at the official Microsoft practice assessment. Sign in, take it in one sitting like the real exam, then read the explanation of every question you missed. Report the score and the weak areas."
+    },
+    {
+      "id": "F07",
+      "stage": "exam week",
+      "title": "Mock exam 1",
+      "kind": "mock",
+      "weekend": true,
+      "minutes": 100,
+      "quiz_questions": 50,
+      "reasks": 0,
+      "detail": "50 exam-style questions in one sitting, timed at 100 minutes like the real exam. Includes one case study and one problem-solution set. Questions follow the exam domain weights."
+    },
+    {
+      "id": "F08",
+      "stage": "exam week",
+      "title": "Weakest domain drill",
+      "kind": "weak_domain",
+      "minutes": 45,
+      "quiz_questions": 15,
+      "reasks": 4,
+      "detail": "The domain with the most open mistakes, or the weakest area from the practice assessment. Reread its cheat notes and open mistakes, then 15 hard questions on it."
+    },
+    {
+      "id": "F09",
+      "stage": "exam week",
+      "title": "Practice assessment (legacy Learn version)",
+      "kind": "assessment",
+      "minutes": 75,
+      "quiz_questions": 0,
+      "reasks": 0,
+      "url": "https://aka.ms/AZ104-LearnPA",
+      "detail": "The official Microsoft practice assessment in its legacy Learn version. Take it in one sitting, then read the explanation of every question you missed. Report the score and the weak areas."
+    },
+    {
+      "id": "F10",
+      "stage": "exam week",
+      "title": "Exam traps sweep",
+      "kind": "traps",
+      "minutes": 45,
+      "quiz_questions": 15,
+      "reasks": 15,
+      "detail": "Reread the Exam traps section of every notes.md, then 15 hard questions built from past mistakes: open ones first, then resolved ones."
+    },
+    {
+      "id": "F11",
+      "stage": "exam week",
+      "title": "Practice assessment retake (AI Skills Navigator)",
+      "kind": "assessment",
+      "minutes": 75,
+      "quiz_questions": 0,
+      "reasks": 0,
+      "url": "https://aka.ms/AZ104-PA",
+      "detail": "Retake the official practice assessment. Aim for 80% or more. Read the explanation of every question you missed. Report the score and the weak areas."
+    },
+    {
+      "id": "F12",
+      "stage": "exam week",
+      "title": "Mock exam 2 and exam-day check",
+      "kind": "mock",
+      "weekend": true,
+      "minutes": 110,
+      "quiz_questions": 50,
+      "reasks": 0,
+      "detail": "50 new exam-style questions, timed at 100 minutes, with a different case study. Then the exam-day checklist: ID, check-in time, and for an online exam the OnVUE system test."
     }
   ]
 }

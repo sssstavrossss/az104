@@ -114,7 +114,7 @@ def build_task(entry):
     return [{
         "id": "task:" + slug, "kind": "task", "title": entry["title"],
         "minutes": entry["minutes"], "source_minutes": entry["minutes"], "url": entry["task"],
-        "module": "Exam readiness", "weekend_only": bool(entry.get("weekend_only")),
+        "module": "Exam readiness",
     }]
 
 
@@ -285,7 +285,7 @@ def main():
     blocks = [{"id": b["id"], "title": b["title"], "domain": b["domain"], "review": bool(b.get("review"))}
               for b in src["blocks"]]
     queue = {"generated": dt.date.today().isoformat(), "exam": src["exam"], "blocks": blocks,
-             "reading": reading, "video": video, "labs": labs}
+             "reading": reading, "video": video, "labs": labs, "final_days": src["final_days"]}
     json.dump(queue, open(os.path.join(SYL, "queue.json"), "w"), indent=1)
     open(os.path.join(SYL, "exam-skills.md"), "w").write(skills)
     open(os.path.join(SYL, "syllabus.md"), "w").write(render_syllabus(queue))
@@ -341,6 +341,15 @@ def render_syllabus(q):
     out.append("")
     for l in q["labs"]:
         out.append("- [%s](%s): about %d min, after %s" % (l["title"], l["url"], l["minutes"], l["after"]))
+    out.append("")
+    out.append("## Final stretch")
+    out.append("")
+    out.append("The days after the material, in this order: five domain reviews, the official practice assessment, "
+               "then exam week. Weekend days go on a weekend where possible.")
+    out.append("")
+    for t in q["final_days"]:
+        link = " [%s](%s)." % (t["url"], t["url"]) if t.get("url") else ""
+        out.append("- **%s** (%s, about %d min%s): %s%s" % (t["title"], t["stage"], t["minutes"], ", weekend" if t.get("weekend") else "", t["detail"], link))
     out.append("")
     return "\n".join(out)
 
