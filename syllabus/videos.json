@@ -1,0 +1,2066 @@
+{
+ "0Knf9nub4-k": {
+  "chapters": [
+   {
+    "end": 44,
+    "start": 0,
+    "title": "Introduction"
+   },
+   {
+    "end": 140,
+    "start": 44,
+    "title": "Materials to prepare"
+   },
+   {
+    "end": 301,
+    "start": 140,
+    "title": "Entra ID"
+   },
+   {
+    "end": 479,
+    "start": 301,
+    "title": "ADDS to Entra Sync"
+   },
+   {
+    "end": 621,
+    "start": 479,
+    "title": "Tenant"
+   },
+   {
+    "end": 668,
+    "start": 621,
+    "title": "Branding"
+   },
+   {
+    "end": 951,
+    "start": 668,
+    "title": "Users"
+   },
+   {
+    "end": 1137,
+    "start": 951,
+    "title": "Groups"
+   },
+   {
+    "end": 1248,
+    "start": 1137,
+    "title": "Devices"
+   },
+   {
+    "end": 1407,
+    "start": 1248,
+    "title": "Licenses"
+   },
+   {
+    "end": 1500,
+    "start": 1407,
+    "title": "SSPR"
+   },
+   {
+    "end": 1643,
+    "start": 1500,
+    "title": "Roles"
+   },
+   {
+    "end": 2088,
+    "start": 1643,
+    "title": "Clouds and regions"
+   },
+   {
+    "end": 2354,
+    "start": 2088,
+    "title": "Subscriptions and Management Groups"
+   },
+   {
+    "end": 2611,
+    "start": 2354,
+    "title": "Cost analysis and budgets"
+   },
+   {
+    "end": 2739,
+    "start": 2611,
+    "title": "Resource Groups"
+   },
+   {
+    "end": 3080,
+    "start": 2739,
+    "title": "Cost saving mechanisms"
+   },
+   {
+    "end": 3275,
+    "start": 3080,
+    "title": "Tags"
+   },
+   {
+    "end": 3549,
+    "start": 3275,
+    "title": "Azure Policy"
+   },
+   {
+    "end": 4016,
+    "start": 3549,
+    "title": "RBAC"
+   },
+   {
+    "end": 4168,
+    "start": 4016,
+    "title": "Resource locking"
+   },
+   {
+    "end": 4215,
+    "start": 4168,
+    "title": "Networking"
+   },
+   {
+    "end": 4800,
+    "start": 4215,
+    "title": "Virtual network"
+   },
+   {
+    "end": 5076,
+    "start": 4800,
+    "title": "Peering"
+   },
+   {
+    "end": 5327,
+    "start": 5076,
+    "title": "Azure Virtual Network Manager"
+   },
+   {
+    "end": 5787,
+    "start": 5327,
+    "title": "Network Security Group"
+   },
+   {
+    "end": 5921,
+    "start": 5787,
+    "title": "Azure Firewall"
+   },
+   {
+    "end": 6095,
+    "start": 5921,
+    "title": "Azure DNS"
+   },
+   {
+    "end": 6411,
+    "start": 6095,
+    "title": "Azure Private DNS"
+   },
+   {
+    "end": 6472,
+    "start": 6411,
+    "title": "Connectivity"
+   },
+   {
+    "end": 6634,
+    "start": 6472,
+    "title": "S2S VPN"
+   },
+   {
+    "end": 6969,
+    "start": 6634,
+    "title": "ExpressRoute"
+   },
+   {
+    "end": 7116,
+    "start": 6969,
+    "title": "Azure Virtual WAN"
+   },
+   {
+    "end": 7195,
+    "start": 7116,
+    "title": "User Defined Routes"
+   },
+   {
+    "end": 7490,
+    "start": 7195,
+    "title": "Service endpoints"
+   },
+   {
+    "end": 7683,
+    "start": 7490,
+    "title": "Private endpoints"
+   },
+   {
+    "end": 7824,
+    "start": 7683,
+    "title": "Azure Bastion"
+   },
+   {
+    "end": 7923,
+    "start": 7824,
+    "title": "Load balancing"
+   },
+   {
+    "end": 8293,
+    "start": 7923,
+    "title": "Azure Load Balancer"
+   },
+   {
+    "end": 8701,
+    "start": 8293,
+    "title": "Azure App Gateway"
+   },
+   {
+    "end": 8811,
+    "start": 8701,
+    "title": "Azure Traffic Manager"
+   },
+   {
+    "end": 8889,
+    "start": 8811,
+    "title": "Azure Cross Region Load Balancer"
+   },
+   {
+    "end": 9110,
+    "start": 8889,
+    "title": "Azure Front Door"
+   },
+   {
+    "end": 9727,
+    "start": 9110,
+    "title": "Storage accounts"
+   },
+   {
+    "end": 9860,
+    "start": 9727,
+    "title": "Storage tools"
+   },
+   {
+    "end": 10145,
+    "start": 9860,
+    "title": "Blob tiering"
+   },
+   {
+    "end": 10222,
+    "start": 10145,
+    "title": "Lifecycle management"
+   },
+   {
+    "end": 10365,
+    "start": 10222,
+    "title": "Object replication"
+   },
+   {
+    "end": 10601,
+    "start": 10365,
+    "title": "Azure Files"
+   },
+   {
+    "end": 10830,
+    "start": 10601,
+    "title": "Access"
+   },
+   {
+    "end": 10974,
+    "start": 10830,
+    "title": "Encryption"
+   },
+   {
+    "end": 11421,
+    "start": 10974,
+    "title": "Managed disks"
+   },
+   {
+    "end": 11707,
+    "start": 11421,
+    "title": "Provisioning resources"
+   },
+   {
+    "end": 11945,
+    "start": 11707,
+    "title": "Types of service"
+   },
+   {
+    "end": 12491,
+    "start": 11945,
+    "title": "Virtual machines"
+   },
+   {
+    "end": 12654,
+    "start": 12491,
+    "title": "Availability Set and Zones"
+   },
+   {
+    "end": 12875,
+    "start": 12654,
+    "title": "VMSS"
+   },
+   {
+    "end": 13045,
+    "start": 12875,
+    "title": "Containers"
+   },
+   {
+    "end": 13354,
+    "start": 13045,
+    "title": "AKS"
+   },
+   {
+    "end": 13525,
+    "start": 13354,
+    "title": "App Service Plan"
+   },
+   {
+    "end": 13848,
+    "start": 13525,
+    "title": "Monitoring"
+   },
+   {
+    "end": 14097,
+    "start": 13848,
+    "title": "Alerting"
+   },
+   {
+    "end": 14345,
+    "start": 14097,
+    "title": "Log Analytics Workspace"
+   },
+   {
+    "end": 14416,
+    "start": 14345,
+    "title": "Network watcher"
+   },
+   {
+    "end": 14494,
+    "start": 14416,
+    "title": "Summary and close"
+   }
+  ],
+  "seconds": 14494
+ },
+ "4nDRvZR2EjU": {
+  "chapters": [
+   {
+    "end": 35,
+    "start": 0,
+    "title": "Intro"
+   },
+   {
+    "end": 105,
+    "start": 35,
+    "title": "Region 101's"
+   },
+   {
+    "end": 220,
+    "start": 105,
+    "title": "Availability Zone basics"
+   },
+   {
+    "end": 365,
+    "start": 220,
+    "title": "Subscription AZ mapping"
+   },
+   {
+    "end": 458,
+    "start": 365,
+    "title": "What AZs are not"
+   },
+   {
+    "end": 589,
+    "start": 458,
+    "title": "Using AZs"
+   },
+   {
+    "end": 715,
+    "start": 589,
+    "title": "Single instance services and AZs"
+   },
+   {
+    "end": 780,
+    "start": 715,
+    "title": "Resilient complete solution"
+   },
+   {
+    "end": 850,
+    "start": 780,
+    "title": "Network considerations"
+   },
+   {
+    "end": 864,
+    "start": 850,
+    "title": "Global services"
+   },
+   {
+    "end": 965,
+    "start": 864,
+    "title": "Summary"
+   }
+  ],
+  "seconds": 965
+ },
+ "9GXKjDJNB9s": {
+  "chapters": [
+   {
+    "end": 40,
+    "start": 0,
+    "title": "Introduction"
+   },
+   {
+    "end": 461,
+    "start": 40,
+    "title": "Portal interactions"
+   },
+   {
+    "end": 1062,
+    "start": 461,
+    "title": "PowerShell Az module"
+   },
+   {
+    "end": 1336,
+    "start": 1062,
+    "title": "Az CLI"
+   },
+   {
+    "end": 1586,
+    "start": 1336,
+    "title": "Cloud shell"
+   },
+   {
+    "end": 1645,
+    "start": 1586,
+    "title": "Using PowerShell summary"
+   },
+   {
+    "end": 1714,
+    "start": 1645,
+    "title": "Using AZ CLI summary"
+   },
+   {
+    "end": 2445,
+    "start": 1714,
+    "title": "Azure Resource Graph"
+   },
+   {
+    "end": 2922,
+    "start": 2445,
+    "title": "Declarative technologies"
+   },
+   {
+    "end": 4252,
+    "start": 2922,
+    "title": "ARM JSON"
+   },
+   {
+    "end": 4924,
+    "start": 4252,
+    "title": "Bicep"
+   },
+   {
+    "end": 5832,
+    "start": 4924,
+    "title": "Git"
+   },
+   {
+    "end": 6402,
+    "start": 5832,
+    "title": "GitHub"
+   },
+   {
+    "end": 7115,
+    "start": 6402,
+    "title": "What is DevOps"
+   },
+   {
+    "end": 7520,
+    "start": 7115,
+    "title": "GitHub Actions"
+   },
+   {
+    "end": 7639,
+    "start": 7520,
+    "title": "Summary and close"
+   }
+  ],
+  "seconds": 7639
+ },
+ "BqNbzeuxTaE": {
+  "chapters": [
+   {
+    "end": 27,
+    "start": 0,
+    "title": "Introduction"
+   },
+   {
+    "end": 48,
+    "start": 27,
+    "title": "Cloud services"
+   },
+   {
+    "end": 153,
+    "start": 48,
+    "title": "Private cloud"
+   },
+   {
+    "end": 308,
+    "start": 153,
+    "title": "Public cloud"
+   },
+   {
+    "end": 330,
+    "start": 308,
+    "title": "Community cloud"
+   },
+   {
+    "end": 378,
+    "start": 330,
+    "title": "Hybrid cloud"
+   },
+   {
+    "end": 719,
+    "start": 378,
+    "title": "What is a cloud"
+   },
+   {
+    "end": 855,
+    "start": 719,
+    "title": "Types of pizza service"
+   },
+   {
+    "end": 1358,
+    "start": 855,
+    "title": "Types of compute service"
+   },
+   {
+    "end": 1660,
+    "start": 1358,
+    "title": "When to use public cloud"
+   },
+   {
+    "end": 1801,
+    "start": 1660,
+    "title": "Public cloud example scenarios"
+   },
+   {
+    "end": 1969,
+    "start": 1801,
+    "title": "Scenarios continued"
+   },
+   {
+    "end": 2379,
+    "start": 1969,
+    "title": "How to start with cloud"
+   },
+   {
+    "end": 2465,
+    "start": 2379,
+    "title": "Types of Azure service"
+   },
+   {
+    "end": 2776,
+    "start": 2465,
+    "title": "How to get Azure"
+   },
+   {
+    "end": 2838,
+    "start": 2776,
+    "title": "EA structures"
+   },
+   {
+    "end": 3000,
+    "start": 2838,
+    "title": "Limits and quotas"
+   },
+   {
+    "end": 3305,
+    "start": 3000,
+    "title": "Reliability"
+   },
+   {
+    "end": 3408,
+    "start": 3305,
+    "title": "Why use Azure"
+   },
+   {
+    "end": 3559,
+    "start": 3408,
+    "title": "Feature focus"
+   },
+   {
+    "end": 3643,
+    "start": 3559,
+    "title": "What does this mean"
+   },
+   {
+    "end": 3680,
+    "start": 3643,
+    "title": "Close"
+   }
+  ],
+  "seconds": 3680
+ },
+ "KRBFVqgxyo4": {
+  "chapters": [
+   {
+    "end": 35,
+    "start": 0,
+    "title": "Introduction"
+   },
+   {
+    "end": 356,
+    "start": 35,
+    "title": "VM Basics"
+   },
+   {
+    "end": 1876,
+    "start": 356,
+    "title": "VM Series and Sizes"
+   },
+   {
+    "end": 2102,
+    "start": 1876,
+    "title": "VM Generations"
+   },
+   {
+    "end": 2259,
+    "start": 2102,
+    "title": "Choose a VM size"
+   },
+   {
+    "end": 3556,
+    "start": 2259,
+    "title": "VM building blocks"
+   },
+   {
+    "end": 3843,
+    "start": 3556,
+    "title": "Supported OS"
+   },
+   {
+    "end": 4369,
+    "start": 3843,
+    "title": "Only child options"
+   },
+   {
+    "end": 4671,
+    "start": 4369,
+    "title": "Maintenance considerations"
+   },
+   {
+    "end": 5046,
+    "start": 4671,
+    "title": "Patching in Azure"
+   },
+   {
+    "end": 5442,
+    "start": 5046,
+    "title": "IMDS"
+   },
+   {
+    "end": 5550,
+    "start": 5442,
+    "title": "Automanage"
+   },
+   {
+    "end": 6058,
+    "start": 5550,
+    "title": "Compute gallery"
+   },
+   {
+    "end": 6425,
+    "start": 6058,
+    "title": "Azure VMware Solution"
+   },
+   {
+    "end": 6967,
+    "start": 6425,
+    "title": "VMSS"
+   },
+   {
+    "end": 7009,
+    "start": 6967,
+    "title": "VMSS Orchestration"
+   },
+   {
+    "end": 7205,
+    "start": 7009,
+    "title": "VMSS Features"
+   },
+   {
+    "end": 7284,
+    "start": 7205,
+    "title": "Compute Fleet"
+   },
+   {
+    "end": 7308,
+    "start": 7284,
+    "title": "Close"
+   }
+  ],
+  "seconds": 7308
+ },
+ "YnFkgLxqrKQ": {
+  "chapters": [
+   {
+    "end": 35,
+    "start": 0,
+    "title": "Introduction"
+   },
+   {
+    "end": 374,
+    "start": 35,
+    "title": "Types of storage"
+   },
+   {
+    "end": 737,
+    "start": 374,
+    "title": "Azure Storage 101"
+   },
+   {
+    "end": 989,
+    "start": 737,
+    "title": "Storage account basics"
+   },
+   {
+    "end": 1062,
+    "start": 989,
+    "title": "Storage durability"
+   },
+   {
+    "end": 1392,
+    "start": 1062,
+    "title": "Resiliency options"
+   },
+   {
+    "end": 1516,
+    "start": 1392,
+    "title": "Storage account failover"
+   },
+   {
+    "end": 1775,
+    "start": 1516,
+    "title": "APIs and other features"
+   },
+   {
+    "end": 2114,
+    "start": 1775,
+    "title": "Object level replication"
+   },
+   {
+    "end": 2139,
+    "start": 2114,
+    "title": "Storage account services"
+   },
+   {
+    "end": 2708,
+    "start": 2139,
+    "title": "Blob offerings"
+   },
+   {
+    "end": 2878,
+    "start": 2708,
+    "title": "Files"
+   },
+   {
+    "end": 2904,
+    "start": 2878,
+    "title": "Table"
+   },
+   {
+    "end": 3086,
+    "start": 2904,
+    "title": "Queue"
+   },
+   {
+    "end": 3258,
+    "start": 3086,
+    "title": "Money"
+   },
+   {
+    "end": 3718,
+    "start": 3258,
+    "title": "Tiering"
+   },
+   {
+    "end": 3872,
+    "start": 3718,
+    "title": "Provisioned based billing services"
+   },
+   {
+    "end": 4056,
+    "start": 3872,
+    "title": "Provisioned v2 standard"
+   },
+   {
+    "end": 4546,
+    "start": 4056,
+    "title": "Data Lake features"
+   },
+   {
+    "end": 4726,
+    "start": 4546,
+    "title": "Hosting a website"
+   },
+   {
+    "end": 4741,
+    "start": 4726,
+    "title": "Access control options"
+   },
+   {
+    "end": 4937,
+    "start": 4741,
+    "title": "Account keys"
+   },
+   {
+    "end": 5004,
+    "start": 4937,
+    "title": "Blob anonymous access"
+   },
+   {
+    "end": 5193,
+    "start": 5004,
+    "title": "Entra ID integrated data plane RBAC"
+   },
+   {
+    "end": 5534,
+    "start": 5193,
+    "title": "Shared Access Signatures"
+   },
+   {
+    "end": 5641,
+    "start": 5534,
+    "title": "Don't worry about key over TLS"
+   },
+   {
+    "end": 5796,
+    "start": 5641,
+    "title": "Encryption"
+   },
+   {
+    "end": 5956,
+    "start": 5796,
+    "title": "Encryption scopes"
+   },
+   {
+    "end": 6288,
+    "start": 5956,
+    "title": "Network protection"
+   },
+   {
+    "end": 6525,
+    "start": 6288,
+    "title": "Lifecycle management"
+   },
+   {
+    "end": 6739,
+    "start": 6525,
+    "title": "Azure Storage Actions"
+   },
+   {
+    "end": 6773,
+    "start": 6739,
+    "title": "Native protection constructs"
+   },
+   {
+    "end": 6905,
+    "start": 6773,
+    "title": "Blob versioning"
+   },
+   {
+    "end": 6957,
+    "start": 6905,
+    "title": "Change feed"
+   },
+   {
+    "end": 7002,
+    "start": 6957,
+    "title": "Soft delete"
+   },
+   {
+    "end": 7068,
+    "start": 7002,
+    "title": "Point-in-time restore"
+   },
+   {
+    "end": 7333,
+    "start": 7068,
+    "title": "Azure File Sync"
+   },
+   {
+    "end": 7600,
+    "start": 7333,
+    "title": "Azure Elastic SAN"
+   },
+   {
+    "end": 7927,
+    "start": 7600,
+    "title": "Azure NetApp Files"
+   },
+   {
+    "end": 8497,
+    "start": 7927,
+    "title": "Managed Disks"
+   },
+   {
+    "end": 8875,
+    "start": 8497,
+    "title": "VM Storage"
+   },
+   {
+    "end": 8935,
+    "start": 8875,
+    "title": "Handling big volumes"
+   },
+   {
+    "end": 9075,
+    "start": 8935,
+    "title": "Storage tools"
+   },
+   {
+    "end": 9158,
+    "start": 9075,
+    "title": "AzCopy"
+   },
+   {
+    "end": 9243,
+    "start": 9158,
+    "title": "Azure Storage Mover"
+   },
+   {
+    "end": 9359,
+    "start": 9243,
+    "title": "Import and Export"
+   },
+   {
+    "end": 9493,
+    "start": 9359,
+    "title": "Data Governance"
+   },
+   {
+    "end": 9518,
+    "start": 9493,
+    "title": "Close"
+   }
+  ],
+  "seconds": 9518
+ },
+ "bMlkYLX4ZfQ": {
+  "chapters": [
+   {
+    "end": 32,
+    "start": 0,
+    "title": "Introduction"
+   },
+   {
+    "end": 238,
+    "start": 32,
+    "title": "Pets and tin soldiers"
+   },
+   {
+    "end": 1966,
+    "start": 238,
+    "title": "Containers"
+   },
+   {
+    "end": 2341,
+    "start": 1966,
+    "title": "Azure Container Instances"
+   },
+   {
+    "end": 5020,
+    "start": 2341,
+    "title": "Azure Kubernetes Service"
+   },
+   {
+    "end": 5404,
+    "start": 5020,
+    "title": "Azure Container Apps"
+   },
+   {
+    "end": 5687,
+    "start": 5404,
+    "title": "Azure Spring Apps"
+   },
+   {
+    "end": 6760,
+    "start": 5687,
+    "title": "App Services"
+   },
+   {
+    "end": 7094,
+    "start": 6760,
+    "title": "Azure Functions"
+   },
+   {
+    "end": 7292,
+    "start": 7094,
+    "title": "Azure Logic Apps"
+   },
+   {
+    "end": 7730,
+    "start": 7292,
+    "title": "Azure Static Web Apps"
+   },
+   {
+    "end": 7838,
+    "start": 7730,
+    "title": "Summary and close"
+   }
+  ],
+  "seconds": 7838
+ },
+ "gzBXFnfvoXo": {
+  "chapters": [
+   {
+    "end": 51,
+    "start": 0,
+    "title": "Introduction"
+   },
+   {
+    "end": 1018,
+    "start": 51,
+    "title": "Monitoring in Azure"
+   },
+   {
+    "end": 1372,
+    "start": 1018,
+    "title": "Diagnostic Settings"
+   },
+   {
+    "end": 1681,
+    "start": 1372,
+    "title": "Azure Monitor Agent and guest monitoring"
+   },
+   {
+    "end": 2241,
+    "start": 1681,
+    "title": "Other service monitoring"
+   },
+   {
+    "end": 2834,
+    "start": 2241,
+    "title": "Types of logs"
+   },
+   {
+    "end": 4341,
+    "start": 2834,
+    "title": "Alerting"
+   },
+   {
+    "end": 4485,
+    "start": 4341,
+    "title": "Action Groups"
+   },
+   {
+    "end": 4812,
+    "start": 4485,
+    "title": "Alert Processing Rules"
+   },
+   {
+    "end": 5186,
+    "start": 4812,
+    "title": "Security Basics"
+   },
+   {
+    "end": 5485,
+    "start": 5186,
+    "title": "Zero Trust"
+   },
+   {
+    "end": 6181,
+    "start": 5485,
+    "title": "Microsoft Defender for ...."
+   },
+   {
+    "end": 6689,
+    "start": 6181,
+    "title": "Microsoft Sentinel"
+   },
+   {
+    "end": 7343,
+    "start": 6689,
+    "title": "Managed Identity"
+   },
+   {
+    "end": 7614,
+    "start": 7343,
+    "title": "Azure Key Vault"
+   },
+   {
+    "end": 7677,
+    "start": 7614,
+    "title": "Summary"
+   }
+  ],
+  "seconds": 7677
+ },
+ "megA6BPpYqo": {
+  "chapters": [
+   {
+    "end": 115,
+    "start": 0,
+    "title": "Introduction"
+   },
+   {
+    "end": 659,
+    "start": 115,
+    "title": "The need for identity"
+   },
+   {
+    "end": 1132,
+    "start": 659,
+    "title": "Decentralized identity"
+   },
+   {
+    "end": 1800,
+    "start": 1132,
+    "title": "Enter Entra ID"
+   },
+   {
+    "end": 2281,
+    "start": 1800,
+    "title": "How do you get Entra ID?"
+   },
+   {
+    "end": 3466,
+    "start": 2281,
+    "title": "Entra ID Objects"
+   },
+   {
+    "end": 3842,
+    "start": 3466,
+    "title": "AD to Entra ID Sync"
+   },
+   {
+    "end": 3914,
+    "start": 3842,
+    "title": "Authentication & Authorization"
+   },
+   {
+    "end": 4421,
+    "start": 3914,
+    "title": "Authentication Options"
+   },
+   {
+    "end": 5251,
+    "start": 4421,
+    "title": "Roles and Administrative Units"
+   },
+   {
+    "end": 5700,
+    "start": 5251,
+    "title": "Privileged Identity Management"
+   },
+   {
+    "end": 5787,
+    "start": 5700,
+    "title": "Entra Permissions Management"
+   },
+   {
+    "end": 5953,
+    "start": 5787,
+    "title": "Access Reviews"
+   },
+   {
+    "end": 6687,
+    "start": 5953,
+    "title": "MFA and Strong Authentication"
+   },
+   {
+    "end": 6782,
+    "start": 6687,
+    "title": "Entra MFA Features"
+   },
+   {
+    "end": 7089,
+    "start": 6782,
+    "title": "Securing registration and SSPR"
+   },
+   {
+    "end": 7553,
+    "start": 7089,
+    "title": "Conditional Access"
+   },
+   {
+    "end": 8272,
+    "start": 7553,
+    "title": "B2B and External ID"
+   },
+   {
+    "end": 8399,
+    "start": 8272,
+    "title": "Entitlement management and workflows"
+   },
+   {
+    "end": 8659,
+    "start": 8399,
+    "title": "Internet and Private Access"
+   },
+   {
+    "end": 8880,
+    "start": 8659,
+    "title": "AD in Azure"
+   },
+   {
+    "end": 8919,
+    "start": 8880,
+    "title": "Close"
+   }
+  ],
+  "seconds": 8919
+ },
+ "nDtCSQyG_I8": {
+  "chapters": [
+   {
+    "end": 41,
+    "start": 0,
+    "title": "Introduction"
+   },
+   {
+    "end": 866,
+    "start": 41,
+    "title": "Virtual network basics"
+   },
+   {
+    "end": 1404,
+    "start": 866,
+    "title": "VM NIC"
+   },
+   {
+    "end": 1796,
+    "start": 1404,
+    "title": "Supported types of traffic"
+   },
+   {
+    "end": 2173,
+    "start": 1796,
+    "title": "IPv6"
+   },
+   {
+    "end": 2773,
+    "start": 2173,
+    "title": "External (Internet) access"
+   },
+   {
+    "end": 2858,
+    "start": 2773,
+    "title": "External access warning"
+   },
+   {
+    "end": 3131,
+    "start": 2858,
+    "title": "Bring your own IP"
+   },
+   {
+    "end": 3350,
+    "start": 3131,
+    "title": "Connecting virtual networks"
+   },
+   {
+    "end": 3951,
+    "start": 3350,
+    "title": "Peering"
+   },
+   {
+    "end": 4175,
+    "start": 3951,
+    "title": "User Defined Routes and appliances"
+   },
+   {
+    "end": 4328,
+    "start": 4175,
+    "title": "Remote gateway use"
+   },
+   {
+    "end": 4499,
+    "start": 4328,
+    "title": "Route server"
+   },
+   {
+    "end": 4746,
+    "start": 4499,
+    "title": "Connecting to on-premises"
+   },
+   {
+    "end": 4972,
+    "start": 4746,
+    "title": "S2S VPN"
+   },
+   {
+    "end": 5464,
+    "start": 4972,
+    "title": "ExpressRoute"
+   },
+   {
+    "end": 5546,
+    "start": 5464,
+    "title": "Resilient ExpressRoute"
+   },
+   {
+    "end": 5620,
+    "start": 5546,
+    "title": "ExpressRoute Metro"
+   },
+   {
+    "end": 5668,
+    "start": 5620,
+    "title": "ExpressRoute Direct"
+   },
+   {
+    "end": 5914,
+    "start": 5668,
+    "title": "Local SKU"
+   },
+   {
+    "end": 6068,
+    "start": 5914,
+    "title": "GlobalReach"
+   },
+   {
+    "end": 6301,
+    "start": 6068,
+    "title": "ExpressRoute FastPath"
+   },
+   {
+    "end": 6345,
+    "start": 6301,
+    "title": "Controlling traffic flows"
+   },
+   {
+    "end": 6559,
+    "start": 6345,
+    "title": "Azure Firewall"
+   },
+   {
+    "end": 6725,
+    "start": 6559,
+    "title": "Network Security Groups"
+   },
+   {
+    "end": 7122,
+    "start": 6725,
+    "title": "Service tags"
+   },
+   {
+    "end": 7328,
+    "start": 7122,
+    "title": "Application Security Groups"
+   },
+   {
+    "end": 7631,
+    "start": 7328,
+    "title": "Azure Virtual WAN"
+   },
+   {
+    "end": 8282,
+    "start": 7631,
+    "title": "Azure Virtual Network Manager"
+   },
+   {
+    "end": 8612,
+    "start": 8282,
+    "title": "Service endpoints"
+   },
+   {
+    "end": 8780,
+    "start": 8612,
+    "title": "Service endpoint policies"
+   },
+   {
+    "end": 8936,
+    "start": 8780,
+    "title": "Private link"
+   },
+   {
+    "end": 9527,
+    "start": 8936,
+    "title": "DNS considerations"
+   },
+   {
+    "end": 9649,
+    "start": 9527,
+    "title": "Private link service"
+   },
+   {
+    "end": 9707,
+    "start": 9649,
+    "title": "DNS in Azure"
+   },
+   {
+    "end": 9978,
+    "start": 9707,
+    "title": "Public DNS services"
+   },
+   {
+    "end": 10301,
+    "start": 9978,
+    "title": "Private DNS zones"
+   },
+   {
+    "end": 10326,
+    "start": 10301,
+    "title": "Close"
+   }
+  ],
+  "seconds": 10326
+ },
+ "nVZYDhB_M64": {
+  "chapters": [
+   {
+    "end": 55,
+    "start": 0,
+    "title": "Introduction"
+   },
+   {
+    "end": 210,
+    "start": 55,
+    "title": "AZ-700 resources"
+   },
+   {
+    "end": 305,
+    "start": 210,
+    "title": "Exam experience and question types"
+   },
+   {
+    "end": 315,
+    "start": 305,
+    "title": "CRAM TIME"
+   },
+   {
+    "end": 573,
+    "start": 315,
+    "title": "Virtual Network basics"
+   },
+   {
+    "end": 975,
+    "start": 573,
+    "title": "Subnets"
+   },
+   {
+    "end": 1380,
+    "start": 975,
+    "title": "Public IPs"
+   },
+   {
+    "end": 1756,
+    "start": 1380,
+    "title": "VNET Peering"
+   },
+   {
+    "end": 2000,
+    "start": 1756,
+    "title": "Gateway transit"
+   },
+   {
+    "end": 2550,
+    "start": 2000,
+    "title": "User Defined Routing"
+   },
+   {
+    "end": 2772,
+    "start": 2550,
+    "title": "NAT Gateway"
+   },
+   {
+    "end": 3282,
+    "start": 2772,
+    "title": "Azure DNS services"
+   },
+   {
+    "end": 3986,
+    "start": 3282,
+    "title": "S2S VPN"
+   },
+   {
+    "end": 4215,
+    "start": 3986,
+    "title": "P2S VPN"
+   },
+   {
+    "end": 4740,
+    "start": 4215,
+    "title": "ExpressRoute"
+   },
+   {
+    "end": 5110,
+    "start": 4740,
+    "title": "Private peering"
+   },
+   {
+    "end": 5308,
+    "start": 5110,
+    "title": "Microsoft peering"
+   },
+   {
+    "end": 5674,
+    "start": 5308,
+    "title": "ExpressRoute SKUs"
+   },
+   {
+    "end": 5980,
+    "start": 5674,
+    "title": "BFD, MACsec and Global Reach"
+   },
+   {
+    "end": 6230,
+    "start": 5980,
+    "title": "Azure Virtual WAN"
+   },
+   {
+    "end": 6365,
+    "start": 6230,
+    "title": "Load balancing solutions"
+   },
+   {
+    "end": 6975,
+    "start": 6365,
+    "title": "Azure Load Balancer"
+   },
+   {
+    "end": 7435,
+    "start": 6975,
+    "title": "Azure App Gateway"
+   },
+   {
+    "end": 7698,
+    "start": 7435,
+    "title": "Azure Traffic Manager"
+   },
+   {
+    "end": 7990,
+    "start": 7698,
+    "title": "Azure Front Door"
+   },
+   {
+    "end": 8770,
+    "start": 7990,
+    "title": "Network Security Groups and Application Security Groups"
+   },
+   {
+    "end": 8910,
+    "start": 8770,
+    "title": "Service Endpoints"
+   },
+   {
+    "end": 9248,
+    "start": 8910,
+    "title": "Private Endpoints"
+   },
+   {
+    "end": 9490,
+    "start": 9248,
+    "title": "App Service integrations"
+   },
+   {
+    "end": 10048,
+    "start": 9490,
+    "title": "Azure Firewall"
+   },
+   {
+    "end": 10220,
+    "start": 10048,
+    "title": "Network monitoring"
+   },
+   {
+    "end": 10319,
+    "start": 10220,
+    "title": "Summary"
+   }
+  ],
+  "seconds": 10319
+ },
+ "qFoHDTxkQII": {
+  "chapters": [],
+  "seconds": 2081
+ },
+ "r6YIlPEC4y4": {
+  "chapters": [
+   {
+    "end": 84,
+    "start": 0,
+    "title": "Intro"
+   },
+   {
+    "end": 560,
+    "start": 84,
+    "title": "Virtual machine basics"
+   },
+   {
+    "end": 1088,
+    "start": 560,
+    "title": "Container basics"
+   },
+   {
+    "end": 1327,
+    "start": 1088,
+    "title": "Container images"
+   },
+   {
+    "end": 2145,
+    "start": 1327,
+    "title": "Using Docker"
+   },
+   {
+    "end": 2415,
+    "start": 2145,
+    "title": "Container image registries"
+   },
+   {
+    "end": 2570,
+    "start": 2415,
+    "title": "Networking and storage with Docker"
+   },
+   {
+    "end": 2716,
+    "start": 2570,
+    "title": "Containers are cattle"
+   },
+   {
+    "end": 2805,
+    "start": 2716,
+    "title": "Container implementation challenges"
+   },
+   {
+    "end": 3035,
+    "start": 2805,
+    "title": "Kubernetes overview"
+   },
+   {
+    "end": 3375,
+    "start": 3035,
+    "title": "Nodes and node pools"
+   },
+   {
+    "end": 3580,
+    "start": 3375,
+    "title": "Namespaces"
+   },
+   {
+    "end": 4010,
+    "start": 3580,
+    "title": "Kubernetes workload deployments"
+   },
+   {
+    "end": 4100,
+    "start": 4010,
+    "title": "Cloud managed Kubernetes offerings"
+   },
+   {
+    "end": 4275,
+    "start": 4100,
+    "title": "Autoscale"
+   },
+   {
+    "end": 4772,
+    "start": 4275,
+    "title": "Networking and storage"
+   },
+   {
+    "end": 5110,
+    "start": 4772,
+    "title": "Performing deployments and GitOps"
+   },
+   {
+    "end": 5478,
+    "start": 5110,
+    "title": "Helm"
+   },
+   {
+    "end": 5588,
+    "start": 5478,
+    "title": "Policy and Gatekeeper"
+   },
+   {
+    "end": 5701,
+    "start": 5588,
+    "title": "Summary"
+   }
+  ],
+  "seconds": 5701
+ },
+ "t-i4XrygWCc": {
+  "chapters": [
+   {
+    "end": 60,
+    "start": 0,
+    "title": "Introduction"
+   },
+   {
+    "end": 361,
+    "start": 60,
+    "title": "Governance 101"
+   },
+   {
+    "end": 572,
+    "start": 361,
+    "title": "Understanding requirements"
+   },
+   {
+    "end": 738,
+    "start": 572,
+    "title": "Compliance manager in Purview"
+   },
+   {
+    "end": 761,
+    "start": 738,
+    "title": "Mitigating risk"
+   },
+   {
+    "end": 769,
+    "start": 761,
+    "title": "Key organizational components"
+   },
+   {
+    "end": 937,
+    "start": 769,
+    "title": "Management groups"
+   },
+   {
+    "end": 1045,
+    "start": 937,
+    "title": "Entra GA Azure resource elevation"
+   },
+   {
+    "end": 1212,
+    "start": 1045,
+    "title": "Organizing management groups"
+   },
+   {
+    "end": 1308,
+    "start": 1212,
+    "title": "Subscriptions"
+   },
+   {
+    "end": 1414,
+    "start": 1308,
+    "title": "Controlling subscription policies"
+   },
+   {
+    "end": 1486,
+    "start": 1414,
+    "title": "Azure limits"
+   },
+   {
+    "end": 1598,
+    "start": 1486,
+    "title": "How many subscriptions?"
+   },
+   {
+    "end": 1775,
+    "start": 1598,
+    "title": "Resource groups"
+   },
+   {
+    "end": 1936,
+    "start": 1775,
+    "title": "Moving resources"
+   },
+   {
+    "end": 2068,
+    "start": 1936,
+    "title": "Naming standards"
+   },
+   {
+    "end": 2514,
+    "start": 2068,
+    "title": "Tags"
+   },
+   {
+    "end": 2536,
+    "start": 2514,
+    "title": "Types of governance"
+   },
+   {
+    "end": 2625,
+    "start": 2536,
+    "title": "Inheritance"
+   },
+   {
+    "end": 2711,
+    "start": 2625,
+    "title": "Who, what and how much"
+   },
+   {
+    "end": 2930,
+    "start": 2711,
+    "title": "Locks"
+   },
+   {
+    "end": 3189,
+    "start": 2930,
+    "title": "ARM and resource structure"
+   },
+   {
+    "end": 3268,
+    "start": 3189,
+    "title": "Actions available on resources"
+   },
+   {
+    "end": 3427,
+    "start": 3268,
+    "title": "Role Based Access Control"
+   },
+   {
+    "end": 3555,
+    "start": 3427,
+    "title": "Role assignments"
+   },
+   {
+    "end": 3654,
+    "start": 3555,
+    "title": "Permissions in a role"
+   },
+   {
+    "end": 3747,
+    "start": 3654,
+    "title": "Data plane roles"
+   },
+   {
+    "end": 3860,
+    "start": 3747,
+    "title": "Sum of role assignments"
+   },
+   {
+    "end": 4070,
+    "start": 3860,
+    "title": "Custom roles"
+   },
+   {
+    "end": 4178,
+    "start": 4070,
+    "title": "PIM usage"
+   },
+   {
+    "end": 4680,
+    "start": 4178,
+    "title": "Attribute Based Access Control"
+   },
+   {
+    "end": 5571,
+    "start": 4680,
+    "title": "Azure Policy"
+   },
+   {
+    "end": 5822,
+    "start": 5571,
+    "title": "Cost management and budgets"
+   },
+   {
+    "end": 5983,
+    "start": 5822,
+    "title": "Budgets"
+   },
+   {
+    "end": 6061,
+    "start": 5983,
+    "title": "Tag inheritance for billing"
+   },
+   {
+    "end": 6279,
+    "start": 6061,
+    "title": "Cost allocation"
+   },
+   {
+    "end": 6315,
+    "start": 6279,
+    "title": "API and PowerBI"
+   },
+   {
+    "end": 6396,
+    "start": 6315,
+    "title": "Pricing calculator"
+   },
+   {
+    "end": 6447,
+    "start": 6396,
+    "title": "Optimizing costs"
+   },
+   {
+    "end": 6628,
+    "start": 6447,
+    "title": "Azure reservations"
+   },
+   {
+    "end": 6852,
+    "start": 6628,
+    "title": "Azure Compute Savings Plan"
+   },
+   {
+    "end": 6911,
+    "start": 6852,
+    "title": "Azure Hybrid Benefit"
+   },
+   {
+    "end": 7098,
+    "start": 6911,
+    "title": "On-demand capacity reservations"
+   },
+   {
+    "end": 7368,
+    "start": 7098,
+    "title": "Deployment stacks"
+   },
+   {
+    "end": 7571,
+    "start": 7368,
+    "title": "Resource graph"
+   },
+   {
+    "end": 7695,
+    "start": 7571,
+    "title": "Resource configuration change"
+   },
+   {
+    "end": 7845,
+    "start": 7695,
+    "title": "Azure Advisor"
+   },
+   {
+    "end": 7898,
+    "start": 7845,
+    "title": "Great resources"
+   },
+   {
+    "end": 7922,
+    "start": 7898,
+    "title": "Close"
+   }
+  ],
+  "seconds": 7922
+ },
+ "tGr1KqnuxeM": {
+  "chapters": [
+   {
+    "end": 45,
+    "start": 0,
+    "title": "Introduction"
+   },
+   {
+    "end": 257,
+    "start": 45,
+    "title": "DR Planned vs Unplanned"
+   },
+   {
+    "end": 723,
+    "start": 257,
+    "title": "What are we protecting against?"
+   },
+   {
+    "end": 812,
+    "start": 723,
+    "title": "Doing stuff and remembering stuff"
+   },
+   {
+    "end": 1452,
+    "start": 812,
+    "title": "What can we do against infra failures"
+   },
+   {
+    "end": 1848,
+    "start": 1452,
+    "title": "Understanding replication requirements"
+   },
+   {
+    "end": 2305,
+    "start": 1848,
+    "title": "What can we do against humans"
+   },
+   {
+    "end": 2786,
+    "start": 2305,
+    "title": "Safe deployment practices"
+   },
+   {
+    "end": 2976,
+    "start": 2786,
+    "title": "What are we protecting against"
+   },
+   {
+    "end": 3171,
+    "start": 2976,
+    "title": "Avoid pets"
+   },
+   {
+    "end": 3628,
+    "start": 3171,
+    "title": "Knowing services that need to be protected"
+   },
+   {
+    "end": 4325,
+    "start": 3628,
+    "title": "Understand availability requirements"
+   },
+   {
+    "end": 4555,
+    "start": 4325,
+    "title": "Test test test"
+   },
+   {
+    "end": 4750,
+    "start": 4555,
+    "title": "Chaos engineering"
+   },
+   {
+    "end": 4821,
+    "start": 4750,
+    "title": "Baskets"
+   },
+   {
+    "end": 5779,
+    "start": 4821,
+    "title": "Azure resiliency constructs"
+   },
+   {
+    "end": 6297,
+    "start": 5779,
+    "title": "Async vs sync replication"
+   },
+   {
+    "end": 6603,
+    "start": 6297,
+    "title": "Understanding azure resource resilience support"
+   },
+   {
+    "end": 7205,
+    "start": 6603,
+    "title": "Multi-region deployments"
+   },
+   {
+    "end": 7295,
+    "start": 7205,
+    "title": "Infrastructure as Code"
+   },
+   {
+    "end": 7427,
+    "start": 7295,
+    "title": "Replication preference"
+   },
+   {
+    "end": 7534,
+    "start": 7427,
+    "title": "Non-stateful components"
+   },
+   {
+    "end": 7935,
+    "start": 7534,
+    "title": "VM replication"
+   },
+   {
+    "end": 8022,
+    "start": 7935,
+    "title": "We don't pick one"
+   },
+   {
+    "end": 8238,
+    "start": 8022,
+    "title": "Clustering in Azure IaaS"
+   },
+   {
+    "end": 8476,
+    "start": 8238,
+    "title": "Azure Backup"
+   },
+   {
+    "end": 8844,
+    "start": 8476,
+    "title": "Protecting backups"
+   },
+   {
+    "end": 8870,
+    "start": 8844,
+    "title": "Close"
+   }
+  ],
+  "seconds": 8870
+ }
+}

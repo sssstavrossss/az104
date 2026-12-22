@@ -1,0 +1,32 @@
+{
+ "start_date": "2026-12-31",
+ "timezone": "Europe/Oslo",
+ "settings": {
+  "budgets": {
+   "weekday": {
+    "read": 20,
+    "watch": 20,
+    "cap": 45,
+    "quiz": 7
+   },
+   "weekend": {
+    "read": 35,
+    "watch": 30,
+    "cap": 70,
+    "quiz": 10
+   }
+  },
+  "tolerance": 4,
+  "labs": {
+   "min_gap_days": 13,
+   "min_minutes": 60,
+   "max_minutes": 240
+  }
+ },
+ "done": {
+  "reading": [],
+  "video": [],
+  "labs": {}
+ },
+ "days": {}
+}

@@ -1,0 +1,713 @@
+{
+  "_about": "Hand-curated input for tools/build_queue.py. Reading = official Microsoft Learn (AZ-104 learning paths, plus official modules and docs that cover exam objectives the paths miss). Watching = John Savill's Technical Training, chapters chosen for AZ-104. A watch range runs from the 'from' chapter up to, but not including, the 'to' chapter ('to' = null runs to the end of the video).",
+  "exam": {
+    "code": "AZ-104",
+    "study_guide": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-104",
+    "certification": "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/",
+    "course": "https://learn.microsoft.com/en-us/training/courses/az-104t00",
+    "skills_version": "Skills measured as of April 17, 2026"
+  },
+  "videos": {
+    "BqNbzeuxTaE": "Azure Master Class v3 - Part 1 - Cloud and Microsoft Azure 101",
+    "megA6BPpYqo": "Azure Master Class v3 - Part 2 - Identity",
+    "t-i4XrygWCc": "Azure Master Class v3 - Part 3 - Governance",
+    "tGr1KqnuxeM": "Azure Master Class v3 - Part 4 - Resiliency",
+    "YnFkgLxqrKQ": "Azure Master Class v3 - Part 5 - Storage",
+    "nDtCSQyG_I8": "Azure Master Class v3 - Part 6 - Networking",
+    "KRBFVqgxyo4": "Azure Master Class v3 - Part 7 - VMs and VMSS",
+    "bMlkYLX4ZfQ": "Azure Master Class v2 - Module 8 - App Services",
+    "gzBXFnfvoXo": "Azure Master Class v2 - Module 10 - Monitoring & Security",
+    "9GXKjDJNB9s": "Azure Master Class v2 - Module 11 - IaC & DevOps",
+    "r6YIlPEC4y4": "DevOps Master Class - Part 7 - Containers & Friends",
+    "4nDRvZR2EjU": "Understanding Microsoft Azure Availability Zones!",
+    "0Knf9nub4-k": "AZ-104 Administrator Associate Study Cram v2",
+    "nVZYDhB_M64": "AZ-700 Designing and Implementing Azure Networking Study Guide",
+    "qFoHDTxkQII": "Azure Role-Based Access Control Deep Dive"
+  },
+  "blocks": [
+    {
+      "id": "B01",
+      "title": "Azure foundations and tooling: regions, subscriptions, Cloud Shell, ARM templates, Bicep",
+      "domain": "compute",
+      "read": [
+        {
+          "module": "learn.wwl.describe-core-architectural-components-of-azure"
+        },
+        {
+          "module": "learn.intro-to-azure-cloud-shell"
+        },
+        {
+          "module": "learn.azure.create-resource-manager-template-vs-code"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview",
+          "title": "What is Bicep?"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/decompile",
+          "title": "Decompile ARM template JSON to Bicep"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/export-template-portal",
+          "title": "Export a template in the Azure portal"
+        }
+      ],
+      "watch": [
+        {
+          "video": "BqNbzeuxTaE",
+          "from": "Types of compute service",
+          "to": "When to use public cloud"
+        },
+        {
+          "video": "BqNbzeuxTaE",
+          "from": "Types of Azure service",
+          "to": "Why use Azure"
+        },
+        {
+          "video": "9GXKjDJNB9s",
+          "from": "Cloud shell",
+          "to": "Using PowerShell summary"
+        },
+        {
+          "video": "9GXKjDJNB9s",
+          "from": "Declarative technologies",
+          "to": "Git"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "title": "Microsoft Entra ID: users, groups, licenses, devices, external users, SSPR",
+      "domain": "identity",
+      "read": [
+        {
+          "module": "learn.wwl.understand-azure-active-directory"
+        },
+        {
+          "module": "learn.wwl.create-configure-manage-identities"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/entra/external-id/what-is-b2b",
+          "title": "B2B collaboration overview (external users)"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/administrative-units",
+          "title": "Administrative units in Microsoft Entra ID"
+        },
+        {
+          "module": "learn.azure.allow-users-to-reset-their-password"
+        }
+      ],
+      "watch": [
+        {
+          "video": "megA6BPpYqo",
+          "from": "Enter Entra ID",
+          "to": "Authentication & Authorization"
+        },
+        {
+          "video": "megA6BPpYqo",
+          "from": "Roles and Administrative Units",
+          "to": "Privileged Identity Management"
+        },
+        {
+          "video": "megA6BPpYqo",
+          "from": "Securing registration and SSPR",
+          "to": "Conditional Access"
+        },
+        {
+          "video": "megA6BPpYqo",
+          "from": "B2B and External ID",
+          "to": "Entitlement management and workflows"
+        },
+        {
+          "video": "megA6BPpYqo",
+          "from": "AD in Azure",
+          "to": "Close"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "title": "Governance: RBAC, management groups, Azure Policy, locks, tags, moving resources, cost",
+      "domain": "identity",
+      "read": [
+        {
+          "module": "learn.secure-azure-resources-with-rbac"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/role-based-access-control/rbac-and-directory-admin-roles",
+          "title": "Azure roles vs Microsoft Entra roles vs classic administrator roles"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/governance/management-groups/overview",
+          "title": "What are Azure management groups?"
+        },
+        {
+          "module": "learn.wwl.enforce-governance-azure-policy-resource-locks"
+        },
+        {
+          "module": "learn.wwl.sovereignty-policy-initiatives"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/tag-resources",
+          "title": "Use tags to organize Azure resources"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/move-resource-group-and-subscription",
+          "title": "Move resources to a new resource group or subscription"
+        },
+        {
+          "module": "learn.azure.analyze-costs-create-budgets-azure-cost-management"
+        },
+        {
+          "module": "learn.intro-to-azure-advisor"
+        }
+      ],
+      "watch": [
+        {
+          "video": "t-i4XrygWCc",
+          "from": "Management groups",
+          "to": "PIM usage"
+        },
+        {
+          "video": "t-i4XrygWCc",
+          "from": "Azure Policy",
+          "to": "Deployment stacks"
+        },
+        {
+          "video": "t-i4XrygWCc",
+          "from": "Azure Advisor",
+          "to": "Great resources"
+        },
+        {
+          "video": "qFoHDTxkQII",
+          "whole": true
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "title": "Virtual networks: subnets, IP addressing, NSGs and ASGs, peering, routes, service and private endpoints, Bastion",
+      "domain": "networking",
+      "read": [
+        {
+          "module": "learn.wwl.configure-virtual-networks"
+        },
+        {
+          "module": "learn.wwl.configure-network-security-groups"
+        },
+        {
+          "module": "learn.wwl.configure-vnet-peering"
+        },
+        {
+          "module": "learn.control-network-traffic-flow-with-routes"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-service-endpoints-overview",
+          "title": "Virtual network service endpoints"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview",
+          "title": "What is a private endpoint?"
+        },
+        {
+          "module": "learn.wwl.plan-implement-azure-bastion"
+        }
+      ],
+      "watch": [
+        {
+          "video": "nDtCSQyG_I8",
+          "from": "Virtual network basics",
+          "to": "IPv6"
+        },
+        {
+          "video": "nDtCSQyG_I8",
+          "from": "External (Internet) access",
+          "to": "Route server"
+        },
+        {
+          "video": "nDtCSQyG_I8",
+          "from": "Azure Firewall",
+          "to": "Azure Virtual WAN"
+        },
+        {
+          "video": "nDtCSQyG_I8",
+          "from": "Service endpoints",
+          "to": "Private link service"
+        },
+        {
+          "video": "0Knf9nub4-k",
+          "from": "Azure Bastion",
+          "to": "Load balancing"
+        }
+      ]
+    },
+    {
+      "id": "B05",
+      "title": "Name resolution, load balancing, and Network Watcher",
+      "domain": "networking",
+      "read": [
+        {
+          "module": "learn.azure.host-domain-azure-dns"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/dns/private-dns-overview",
+          "title": "What is Azure Private DNS?"
+        },
+        {
+          "module": "learn.azure.intro-to-azure-load-balancer"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/load-balancer/components",
+          "title": "Azure Load Balancer components"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/load-balancer/load-balancer-custom-probe-overview",
+          "title": "Azure Load Balancer health probes"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/troubleshoot/azure/load-balancer/troubleshoot-common-problems/no-inbound-connectivity-standard-external-load-balancers",
+          "title": "Troubleshoot: no inbound connectivity to a Standard public load balancer"
+        },
+        {
+          "module": "learn.azure.intro-to-azure-application-gateway"
+        },
+        {
+          "module": "learn.azure.intro-to-azure-network-watcher"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/network-watcher/connection-monitor-overview",
+          "title": "Connection monitor overview"
+        }
+      ],
+      "watch": [
+        {
+          "video": "nDtCSQyG_I8",
+          "from": "DNS in Azure",
+          "to": "Close"
+        },
+        {
+          "video": "nVZYDhB_M64",
+          "from": "Azure DNS services",
+          "to": "S2S VPN"
+        },
+        {
+          "video": "nVZYDhB_M64",
+          "from": "Load balancing solutions",
+          "to": "Azure Traffic Manager"
+        },
+        {
+          "video": "nVZYDhB_M64",
+          "from": "Network monitoring",
+          "to": "Summary"
+        }
+      ]
+    },
+    {
+      "id": "B06",
+      "title": "Storage: accounts, redundancy, network access, Blob Storage, SAS and keys, Azure Files, AzCopy",
+      "domain": "storage",
+      "read": [
+        {
+          "module": "learn.wwl.configure-storage-accounts"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/storage/common/storage-network-security",
+          "title": "Azure Storage firewalls and virtual networks"
+        },
+        {
+          "module": "learn.wwl.configure-blob-storage"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/storage/blobs/versioning-overview",
+          "title": "Blob versioning"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/storage/blobs/soft-delete-blob-overview",
+          "title": "Soft delete for blobs"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/storage/blobs/object-replication-overview",
+          "title": "Object replication for block blobs"
+        },
+        {
+          "module": "learn.wwl.configure-storage-security"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/rest/api/storageservices/define-stored-access-policy",
+          "title": "Define a stored access policy"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/storage/common/storage-account-keys-manage",
+          "title": "Manage storage account access keys"
+        },
+        {
+          "module": "learn.wwl.configure-azure-files-file-sync"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/storage/files/storage-files-active-directory-overview",
+          "title": "Identity-based authentication for Azure Files"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/storage/common/storage-use-azcopy-v10",
+          "title": "Get started with AzCopy"
+        }
+      ],
+      "watch": [
+        {
+          "video": "YnFkgLxqrKQ",
+          "from": "Azure Storage 101",
+          "to": "Table"
+        },
+        {
+          "video": "YnFkgLxqrKQ",
+          "from": "Money",
+          "to": "Provisioned based billing services"
+        },
+        {
+          "video": "YnFkgLxqrKQ",
+          "from": "Access control options",
+          "to": "Azure Storage Actions"
+        },
+        {
+          "video": "YnFkgLxqrKQ",
+          "from": "Native protection constructs",
+          "to": "Azure Elastic SAN"
+        },
+        {
+          "video": "YnFkgLxqrKQ",
+          "from": "Storage tools",
+          "to": "Import and Export"
+        }
+      ]
+    },
+    {
+      "id": "B07",
+      "title": "Virtual machines: create, size, disks, encryption, moving, availability sets and zones, scale sets",
+      "domain": "compute",
+      "read": [
+        {
+          "module": "learn.introduction-to-azure-virtual-machines"
+        },
+        {
+          "module": "learn.add-and-size-disks-in-azure-virtual-machines"
+        },
+        {
+          "module": "learn.wwl.implement-disk-encryption-azure-virtual-machines"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/resize-vm",
+          "title": "Change the size of a virtual machine"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/move-limitations/virtual-machines-move-limitations",
+          "title": "Move a VM to another resource group or subscription"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/resource-mover/overview",
+          "title": "Azure Resource Mover (move VMs across regions)"
+        },
+        {
+          "module": "learn.wwl.configure-virtual-machine-availability"
+        },
+        {
+          "module": "learn.azure.intro-to-azure-virtual-machine-scale-sets"
+        }
+      ],
+      "watch": [
+        {
+          "video": "KRBFVqgxyo4",
+          "from": "VM Basics",
+          "to": "Supported OS"
+        },
+        {
+          "video": "YnFkgLxqrKQ",
+          "from": "Managed Disks",
+          "to": "Handling big volumes"
+        },
+        {
+          "video": "4nDRvZR2EjU",
+          "from": "Region 101's",
+          "to": "Summary"
+        },
+        {
+          "video": "KRBFVqgxyo4",
+          "from": "VMSS",
+          "to": "Compute Fleet"
+        }
+      ]
+    },
+    {
+      "id": "B08",
+      "title": "App Service and containers: plans, scaling, slots, TLS, networking, ACR, ACI, Container Apps",
+      "domain": "compute",
+      "read": [
+        {
+          "module": "learn.wwl.configure-app-service-plans"
+        },
+        {
+          "module": "learn.wwl.configure-azure-app-services"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/app-service/configure-ssl-bindings",
+          "title": "Secure a custom DNS name with a TLS/SSL binding"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/app-service/networking-features",
+          "title": "App Service networking features"
+        },
+        {
+          "module": "learn.wwl.configure-azure-container-instances"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/container-registry/container-registry-intro",
+          "title": "Introduction to Azure Container Registry"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/container-registry/container-registry-skus",
+          "title": "Azure Container Registry service tiers"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/container-apps/overview",
+          "title": "Azure Container Apps overview"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/container-apps/scale-app",
+          "title": "Set scaling rules in Azure Container Apps"
+        }
+      ],
+      "watch": [
+        {
+          "video": "bMlkYLX4ZfQ",
+          "from": "App Services",
+          "to": "Azure Functions"
+        },
+        {
+          "video": "nVZYDhB_M64",
+          "from": "App Service integrations",
+          "to": "Azure Firewall"
+        },
+        {
+          "video": "bMlkYLX4ZfQ",
+          "from": "Containers",
+          "to": "Azure Kubernetes Service"
+        },
+        {
+          "video": "r6YIlPEC4y4",
+          "from": "Container image registries",
+          "to": "Networking and storage with Docker"
+        },
+        {
+          "video": "bMlkYLX4ZfQ",
+          "from": "Azure Container Apps",
+          "to": "Azure Spring Apps"
+        }
+      ]
+    },
+    {
+      "id": "B09",
+      "title": "Monitoring: Azure Monitor metrics and logs, Log Analytics, KQL, alerts, insights",
+      "domain": "monitoring",
+      "read": [
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/overview",
+          "title": "Azure Monitor overview"
+        },
+        {
+          "module": "learn.azure.monitor-azure-vm-using-diagnostic-data"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/azure-monitor/platform/diagnostic-settings",
+          "title": "Diagnostic settings in Azure Monitor"
+        },
+        {
+          "module": "learn.wwl.create-configure-log-analytics-workspace"
+        },
+        {
+          "module": "learn.write-first-query-kusto-query-language"
+        },
+        {
+          "module": "learn.wwl.configure-alerts-responses"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/storage/common/storage-insights-overview",
+          "title": "Storage insights"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/network-watcher/network-insights-overview",
+          "title": "Azure Monitor network insights"
+        }
+      ],
+      "watch": [
+        {
+          "video": "gzBXFnfvoXo",
+          "from": "Monitoring in Azure",
+          "to": "Security Basics"
+        }
+      ]
+    },
+    {
+      "id": "B10",
+      "title": "Backup and disaster recovery: vaults, policies, restore, Site Recovery, reports",
+      "domain": "monitoring",
+      "read": [
+        {
+          "module": "learn.introduction-to-azure-backup"
+        },
+        {
+          "module": "learn.protect-virtual-machines-with-azure-backup"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/backup/backup-azure-recovery-services-vault-overview",
+          "title": "Recovery Services vaults overview"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/backup/backup-vault-overview",
+          "title": "Backup vaults overview"
+        },
+        {
+          "module": "learn.intro-to-azure-site-recovery"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/site-recovery/azure-to-azure-tutorial-enable-replication",
+          "title": "Tutorial: set up disaster recovery for Azure VMs"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/site-recovery/azure-to-azure-tutorial-failover-failback",
+          "title": "Tutorial: fail over Azure VMs to a secondary region"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/backup/configure-reports",
+          "title": "Configure Azure Backup reports"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/backup/backup-azure-monitoring-built-in-monitor",
+          "title": "Monitor Azure Backup workloads and alerts"
+        }
+      ],
+      "watch": [
+        {
+          "video": "tGr1KqnuxeM",
+          "from": "Azure resiliency constructs",
+          "to": "Multi-region deployments"
+        },
+        {
+          "video": "tGr1KqnuxeM",
+          "from": "VM replication",
+          "to": "We don't pick one"
+        },
+        {
+          "video": "tGr1KqnuxeM",
+          "from": "Azure Backup",
+          "to": "Close"
+        }
+      ]
+    },
+    {
+      "id": "B11",
+      "title": "Final review: AZ-104 Study Cram v2",
+      "domain": "review",
+      "review": true,
+      "read": [],
+      "watch": [
+        {
+          "video": "0Knf9nub4-k",
+          "from": "Materials to prepare",
+          "to": null
+        }
+      ]
+    },
+    {
+      "id": "B12",
+      "title": "Exam readiness: exam sandbox and the official practice assessment",
+      "domain": "review",
+      "review": true,
+      "read": [
+        {
+          "task": "https://aka.ms/examdemo",
+          "title": "Exam sandbox: try the exam UI and question types",
+          "minutes": 15
+        },
+        {
+          "task": "https://aka.ms/AZ104-PA",
+          "title": "Official AZ-104 Practice Assessment on AI Skills Navigator (sign in; take it like the real exam)",
+          "minutes": 60,
+          "weekend_only": true
+        }
+      ],
+      "watch": []
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB_01",
+      "file": "LAB_01-Manage_Entra_ID_Identities",
+      "after": "B02"
+    },
+    {
+      "id": "LAB_02a",
+      "file": "LAB_02a_Manage_Subscriptions_and_RBAC_Entra",
+      "after": "B03"
+    },
+    {
+      "id": "LAB_02b",
+      "file": "LAB_02b-Manage_Governance_via_Azure_Policy",
+      "after": "B03"
+    },
+    {
+      "id": "LAB_03b",
+      "file": "LAB_03b-Manage_Azure_Resources_by_Using_ARM_Templates",
+      "after": "B03"
+    },
+    {
+      "id": "LAB_04",
+      "file": "LAB_04-Implement_Virtual_Networking",
+      "after": "B04"
+    },
+    {
+      "id": "LAB_05",
+      "file": "LAB_05-Implement_Intersite_Connectivity",
+      "after": "B04"
+    },
+    {
+      "id": "LAB_06",
+      "file": "LAB_06-Implement_Network_Traffic_Management",
+      "after": "B05"
+    },
+    {
+      "id": "LAB_07",
+      "file": "LAB_07-Manage_Azure_Storage",
+      "after": "B06"
+    },
+    {
+      "id": "LAB_08",
+      "file": "LAB_08-Manage_Virtual_Machines",
+      "after": "B07"
+    },
+    {
+      "id": "LAB_09a",
+      "file": "LAB_09a-Implement_Web_Apps",
+      "after": "B08"
+    },
+    {
+      "id": "LAB_09b",
+      "file": "LAB_09b-Implement_Azure_Container_Instances",
+      "after": "B08"
+    },
+    {
+      "id": "LAB_09c",
+      "file": "LAB_09c-Implement-Azure-Container-Apps",
+      "after": "B08"
+    },
+    {
+      "id": "LAB_11",
+      "file": "LAB_11-Implement_Monitoring",
+      "after": "B09"
+    },
+    {
+      "id": "LAB_10",
+      "file": "LAB_10-Implement_Data_Protection",
+      "after": "B10"
+    }
+  ]
+}
