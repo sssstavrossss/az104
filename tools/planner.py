@@ -277,8 +277,7 @@ def reminders(d, queue, progress):
         msg = "Lab weekend on %s: %s, about %d min (extra)." % (
             lab["date"].strftime("%a %d %b"), ", ".join(l["id"] for l in lab["labs"]), minutes(lab["labs"]))
         if not done_sets(progress)["lab_days"]:
-            msg += (" Before then, create an Azure free account (https://azure.microsoft.com/free) "
-                    "and set a cost budget with an email alert.")
+            msg += " Before then, check that your Azure subscription has a cost budget with an email alert."
         out.append(msg)
     study = [r for r in rows if not r["off"]]
     end = study[-1]["date"] if study else d

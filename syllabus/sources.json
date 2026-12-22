@@ -44,6 +44,14 @@
           "title": "What is Bicep?"
         },
         {
+          "doc": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/file",
+          "title": "Bicep file structure and syntax"
+        },
+        {
+          "doc": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deploy-cli",
+          "title": "Deploy Bicep files with the Azure CLI"
+        },
+        {
           "doc": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/decompile",
           "title": "Decompile ARM template JSON to Bicep"
         },

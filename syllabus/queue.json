@@ -334,6 +334,28 @@
    "block": "B01"
   },
   {
+   "id": "doc:azure/azure-resource-manager/bicep/file",
+   "kind": "doc",
+   "title": "Bicep file structure and syntax",
+   "minutes": 11,
+   "source_minutes": 11,
+   "url": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/file",
+   "module": "Microsoft Learn docs",
+   "skim_note": null,
+   "block": "B01"
+  },
+  {
+   "id": "doc:azure/azure-resource-manager/bicep/deploy-cli",
+   "kind": "doc",
+   "title": "Deploy Bicep files with the Azure CLI",
+   "minutes": 9,
+   "source_minutes": 9,
+   "url": "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deploy-cli",
+   "module": "Microsoft Learn docs",
+   "skim_note": null,
+   "block": "B01"
+  },
+  {
    "id": "doc:azure/azure-resource-manager/bicep/decompile",
    "kind": "doc",
    "title": "Decompile ARM template JSON to Bicep",
