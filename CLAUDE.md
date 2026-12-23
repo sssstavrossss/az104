@@ -35,6 +35,10 @@ python3 tools/build_queue.py                            # rebuild the queue afte
 
 Exam domains and weights (skills measured as of April 17, 2026): identity and governance 20-25%, storage 15-20%, compute 20-25%, networking 15-20%, monitoring and backup 10-15%. The `domain` field of each block maps to these. If the study guide changes, rerun `tools/build_queue.py` and tell the learner what changed.
 
+## Schedule
+
+Two T3 Code scheduled tasks on the learner's Mac drive the program. Both post to the setup thread, and each run starts a fresh session: "AZ-104 daily curriculum" runs the morning routine at 09:00, and "AZ-104: switch on the daily schedule" turns it on once, on 2026-12-31. They are not in this repo. To pause the program, change the time, or switch it off, find them with `list_scheduled_tasks` and change them with `schedule_task`. Everything else a session needs is in this repo, so any new session in this folder can pick up where the last one stopped.
+
 ## Morning routine (scheduled daily at 09:00 Europe/Oslo)
 
 1. `git pull --rebase --quiet`.
